@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#BFD8F2">
+<meta name="robots" content="noindex">
+<title>FILE 004 — YOUTIFUL</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=DM+Sans:wght@400;500&family=Playfair+Display:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-scene="s-intro">
+<div class="scene" aria-hidden="true">
+  <div class="sk k-intro"></div><div class="sk k-letter"></div><div class="sk k-player"></div><div class="sk k-final"></div>
+  <div class="sun"></div>
+  <img class="cl c1" src="assets/cloud-1.png" alt=""><img class="cl c2" src="assets/cloud-2.png" alt="">
+  <img class="cl c3" src="assets/cloud-3.png" alt=""><img class="cl c4" src="assets/cloud-4.png" alt="">
+  <img class="ly far" src="assets/hills-far.svg" alt="">
+  <img class="cl c5" src="assets/cloud-2.png" alt="">
+  <img class="ly mid" src="assets/hills-mid.svg" alt="">
+  <img class="ly back" src="assets/meadow-back.svg" alt="">
+  <img class="ly near" src="assets/hills-near.svg" alt="">
+  <div class="bf b1"><img src="assets/butterfly-pink.svg" alt=""></div>
+  <div class="bf b2"><img src="assets/butterfly-lilac.svg" alt=""></div>
+  <div class="bf b3"><img src="assets/butterfly-butter.svg" alt=""></div>
+  <img class="ly front" src="assets/meadow-front.svg" alt="">
+</div>
+<canvas id="sky" aria-hidden="true"></canvas>
+<div class="tag">FILE 004 — CONFIDENTIAL</div>
+
+<main>
+<!-- SCREEN 1 -->
+<section class="screen active" id="s-intro" aria-label="Introduction">
+  <p class="term">INITIALISING ARCHIVE<span class="cursor">_</span></p>
+  <div class="intro-body">
+    <p class="small t1">THE CASABLANCA FILES</p>
+    <p class="small t2">FILE 004</p>
+    <h1 class="t3">Youtiful</h1>
+    <p class="sub t4">A DIGITAL LETTER, SET TO MUSIC</p>
+    <dl class="meta t5">
+      <div><dt>RECIPIENT</dt><dd>CASABLANCA</dd></div>
+      <div><dt>AUTHOR</dt><dd>INVESTIGATOR CHRISTINE</dd></div>
+      <div><dt>CLASSIFICATION</dt><dd>PERSONAL</dd></div>
+    </dl>
+    <p class="verse t6">Some people remind you of a song.<br><br>Some songs remind you of a person.<br><br>And sometimes, you find yourself wishing you could explain exactly why.</p>
+    <button class="btn t7" data-go="s-letter">[ OPEN THE ARCHIVE ]</button>
+  </div>
+</section>
+
+<!-- SCREEN 2 -->
+<section class="screen" id="s-letter" aria-label="Introductory letter">
+  <div class="paper">
+    <p class="l1">Before you listen, there's something I want you to know.</p>
+    <p class="l2">I chose this song because it reminds me of you. Not necessarily because every word describes you, but because of the feeling it leaves behind.</p>
+    <p class="l3">I wish you could see yourself through my eyes, even for a moment.</p>
+    <p class="l4">Perhaps then you'd understand why I wanted you to have this.</p>
+  </div>
+  <button class="btn l5" id="btn-play-start">[ PLAY FILE 004 ♡ ]</button>
+</section>
+
+<!-- SCREEN 3 -->
+<section class="screen" id="s-player" aria-label="Music experience">
+  <div class="msg-wrap" aria-live="polite">
+    <article class="msg" id="msg">
+      <h2 id="msg-head"></h2>
+      <p id="msg-body"></p>
+    </article>
+  </div>
+
+  <div class="player">
+    <div id="yt-box" class="yt-box" hidden><div id="yt-mount"></div></div>
+    <p class="notice" id="notice" hidden></p>
+    <div class="now">
+      <div class="viz" id="viz" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+      <div><p class="song">Youtiful</p><p class="artist">Stray Kids</p></div>
+    </div>
+    <input type="range" id="seek" min="0" max="1000" value="0" step="1" aria-label="Song progress">
+    <div class="times"><span id="t-cur">0:00</span><span id="t-dur">--:--</span></div>
+    <button class="play" id="btn-toggle" aria-label="Play">
+      <svg id="ic-play" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+      <svg id="ic-pause" viewBox="0 0 24 24" hidden><path d="M7 5h4v14H7zM13 5h4v14h-4z"/></svg>
+    </button>
+  </div>
+</section>
+
+<!-- SCREEN 4 -->
+<section class="screen" id="s-final" aria-label="A message from Christine">
+  <svg class="constellation" viewBox="0 0 120 108" aria-hidden="true">
+    <defs>
+      <linearGradient id="hg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffc2d6"/><stop offset=".55" stop-color="#ffd8c6"/><stop offset="1" stop-color="#d6c6f5"/></linearGradient>
+      <radialGradient id="hs" cx=".32" cy=".25" r=".6"><stop offset="0" stop-color="#fff" stop-opacity=".95"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+      <filter id="hb" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="5"/></filter>
+    </defs>
+    <path class="h-glow" d="M60 96 C26 70 10 50 10 32 C10 18 21 8 34 8 C45 8 54 14 60 24 C66 14 75 8 86 8 C99 8 110 18 110 32 C110 50 94 70 60 96Z" filter="url(#hb)"/>
+    <path class="h-fill" d="M60 96 C26 70 10 50 10 32 C10 18 21 8 34 8 C45 8 54 14 60 24 C66 14 75 8 86 8 C99 8 110 18 110 32 C110 50 94 70 60 96Z" fill="url(#hg)"/>
+    <path class="h-fill" d="M60 96 C26 70 10 50 10 32 C10 18 21 8 34 8 C45 8 54 14 60 24 C66 14 75 8 86 8 C99 8 110 18 110 32 C110 50 94 70 60 96Z" fill="url(#hs)"/>
+    <path id="heart-line" d="M60 96 C26 70 10 50 10 32 C10 18 21 8 34 8 C45 8 54 14 60 24 C66 14 75 8 86 8 C99 8 110 18 110 32 C110 50 94 70 60 96Z" pathLength="1"/>
+    <g id="heart-dots"></g>
+  </svg>
+  <div class="final-text">
+    <p class="f1">Perhaps this is my way of telling you something I don't say nearly enough.</p>
+    <p class="f2 big">You are loved.</p>
+    <p class="f3">Not because of what you do for anyone.<br>Not because of what you achieve.<br>Not because you always have to be strong.</p>
+    <p class="f4">Simply because you are you.</p>
+    <p class="f5">And I am so incredibly glad that I found you.</p>
+    <p class="f6 youtiful">YOU ARE, AND ALWAYS WILL BE, YOUTIFUL.</p>
+    <p class="f7 sign">— INVESTIGATOR CHRISTINE</p>
+  </div>
+  <div class="final-actions f8">
+    <button class="btn" id="btn-next">[ PROCEED TO FILE 005 ]</button>
+    <p class="notice" id="next-notice" hidden>File 005 is still being prepared. Check back soon ♡</p>
+    <button class="link" id="btn-replay">listen again</button>
+  </div>
+</section>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
